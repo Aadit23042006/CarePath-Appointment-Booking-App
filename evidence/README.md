@@ -1,6 +1,6 @@
 # Evidence
 
-`figma_thumbnail.png` is the visual overview image embedded in the uploaded CP.fig export.
+`figma_thumbnail.png` is the visual overview image embedded in the uploaded CarePath_Appointment_Booking_App.fig export.
 
 No live Present-mode screenshots or automated interaction test results were supplied, so none are fabricated here. Add genuine screenshots after running the prototype in Figma.
 
